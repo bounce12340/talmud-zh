@@ -1,0 +1,4 @@
+root: index.html
+ignore:
+  - node_modules/
+  - .github/

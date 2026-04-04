@@ -1,0 +1,41 @@
+name: 內容建議
+description: 建議新增章節、註解或改進內容
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝你提出內容建議！請填寫以下資訊。
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 內容建議
+      description: 請描述你希望新增或修改的內容
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 來源出處
+      description: 如有參考來源，請提供連結或出處
+  - type: textarea
+    id: rationale
+    attributes:
+      label: 理由說明
+      description: 為什麼這個內容值得加入？
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 內容類別
+      options:
+        - 章節摘要
+        - 核心觀念
+        - 代表性金句
+        - 概念圖解
+        - 註解補充
+        - 其他
+    validations:
+      required: true

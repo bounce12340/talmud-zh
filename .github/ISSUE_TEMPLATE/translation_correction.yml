@@ -1,0 +1,49 @@
+name: 翻譯修正
+description: 修正翻譯錯誤、語意不清或用詞不一致
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝你協助修正翻譯！請提供詳細資訊。
+  - type: input
+    id: chapter
+    attributes:
+      label: 章節位置
+      description: 請指出哪個篇章/章節有問題
+      placeholder: 例如：《安息日》篇 第 5 章
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: 錯誤翻譯
+      description: 目前的錯誤翻譯是什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 正確翻譯
+      description: 請提供正確的翻譯
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: 英文原文
+      description: 如有英文原文，請提供
+  - type: dropdown
+    id: category
+    attributes:
+      label: 問題類別
+      options:
+        - 翻譯錯誤
+        - 語意不清
+        - 用詞不一致
+        - 專有名詞錯誤
+        - 遺漏內容
+        - 其他
+    validations:
+      required: true

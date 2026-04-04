@@ -1,0 +1,33 @@
+name: 功能建議
+description: 提出新功能或改進建議
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝你提出建議！請填寫以下資訊。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 相關問題
+      description: 你的功能建議是否與某個問題相關？
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 功能建議
+      description: 請描述你希望看到的功能
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 使用情境
+      description: 這個功能的使用情境是什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: mockup
+    attributes:
+      label: 設計想法
+      description: 如有設計草圖或參考範例，請描述
